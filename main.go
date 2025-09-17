@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 	"time"
-	"mps/internal/mps" // Replace with your actual module name
+	"github.com/timastras9/MPS-GPU-Acceleration-with-Go/internal/mps"
 )
 
 func main() {
